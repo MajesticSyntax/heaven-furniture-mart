@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'motion/react';
 import { Sparkles, Eye, Info, Check, ShieldCheck, Ruler, Layers } from 'lucide-react';
 import { HOTSPOTS_DATA } from '../data/furnitureData';
 import { FurnitureHotspot } from '../types';
+import heroImg from '../assets/images/regenerated_image_1788293494014.png';
 
 interface FurnitureHeroProps {
   onSelectProduct: (productName: string) => void;
@@ -52,7 +53,7 @@ export const FurnitureHero: React.FC<FurnitureHeroProps> = ({
             >
               <img
                 id="furniture-hero-image"
-                src="/src/assets/images/regenerated_image_1788293494014.png"
+                src={heroImg}
                 alt="Luxury Wooden Furniture Living Suite"
                 className="object-contain drop-shadow-[0_20px_35px_rgba(50,30,15,0.14)] w-full max-w-[320px] sm:max-w-[480px] lg:max-w-[620px] h-auto mx-auto"
                 style={{ borderRadius: '21px' }}

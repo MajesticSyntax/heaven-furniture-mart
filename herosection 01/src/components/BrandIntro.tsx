@@ -2,8 +2,8 @@ import React, { useState, useRef } from 'react';
 import { motion, AnimatePresence, useInView } from 'motion/react';
 import { ArrowRight } from 'lucide-react';
 
-const chairFront     = '/src/assets/images/regenerated_image_1788264306117.png';
-const chairSideAngle = '/src/assets/images/regenerated_image_1788264309612.png';
+import chairFront from '../assets/images/regenerated_image_1788264306117.png';
+import chairSideAngle from '../assets/images/regenerated_image_1788264309612.png';
 
 const views = [
   { id: 'front', src: chairFront,     label: 'Front View'  },

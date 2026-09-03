@@ -15,14 +15,14 @@ interface CollectionItem {
 }
 
 // ─── Local image paths (copied into project assets) ──────────────────────────
-const goldRococoSofa      = '/src/assets/images/gold_rococo_sofa_1788238336368.jpg';
-const ivoryCarvedChairs   = '/src/assets/images/ivory_carved_chairs_1788238348549.jpg';
-const tallWoodWardrobe    = '/src/assets/images/tall_wood_wardrobe_1788238362481.jpg';
-const navyVanityMirror    = '/src/assets/images/navy_vanity_mirror_1788238375741.jpg';
-const beigeSofaSet        = '/src/assets/images/beige_sofa_set_1788238395547.jpg';
-const beigeWingbackChairs = '/src/assets/images/beige_wingback_chairs_1788238409116.jpg';
-const blueModernCouch     = '/src/assets/images/blue_modern_couch_1788238425759.jpg';
-const modernStudyDesk     = '/src/assets/images/modern_study_desk_1788238443877.jpg';
+import goldRococoSofa from '../assets/images/gold_rococo_sofa_1788238336368.jpg';
+import ivoryCarvedChairs from '../assets/images/ivory_carved_chairs_1788238348549.jpg';
+import tallWoodWardrobe from '../assets/images/tall_wood_wardrobe_1788238362481.jpg';
+import navyVanityMirror from '../assets/images/navy_vanity_mirror_1788238375741.jpg';
+import beigeSofaSet from '../assets/images/beige_sofa_set_1788238395547.jpg';
+import beigeWingbackChairs from '../assets/images/beige_wingback_chairs_1788238409116.jpg';
+import blueModernCouch from '../assets/images/blue_modern_couch_1788238425759.jpg';
+import modernStudyDesk from '../assets/images/modern_study_desk_1788238443877.jpg';
 
 // ─── Data ─────────────────────────────────────────────────────────────────────
 const column1Items: CollectionItem[] = [
