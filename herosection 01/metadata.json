@@ -1,0 +1,8 @@
+{
+  "name": "HEAVEN - Furniture Mart- hero section",
+  "description": "Luxury handcrafted furniture built around you. Explore curated collections, bespoke living room sets, and accessible comfort.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Customer Testimonials",
+  "description": "Interactive customer testimonials carousel with smooth animations and exact visual fidelity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

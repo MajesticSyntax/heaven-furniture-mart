@@ -1,0 +1,6 @@
+{
+  "name": "Milestones Timeline",
+  "description": "An interactive milestones timeline with smooth animations and transitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

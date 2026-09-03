@@ -1,0 +1,6 @@
+{
+  "name": "Collections Snapshot",
+  "description": "Explore a selection of signature furniture collections in a curated showroom snapshot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

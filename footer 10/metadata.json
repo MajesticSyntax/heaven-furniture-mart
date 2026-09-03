@@ -1,0 +1,8 @@
+{
+  "name": "Footer Part",
+  "description": "Luxury furniture and interior styling studio brand footer and portal interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

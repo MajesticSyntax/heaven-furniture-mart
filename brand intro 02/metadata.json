@@ -1,0 +1,8 @@
+{
+  "name": "Charcoal Corner Chair",
+  "description": "Showcase of the elegant and refined Charcoal Corner Chair with customizable design options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

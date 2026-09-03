@@ -1,0 +1,7 @@
+{
+  "name": "Furniture Catalog",
+  "description": "Explore a furniture catalog collection shaped by craft, comfort, and character.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

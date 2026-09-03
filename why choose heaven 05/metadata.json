@@ -1,0 +1,6 @@
+{
+  "name": "Why Choose Heaven",
+  "description": "Interactive showcase highlighting the three key reasons homeowners trust Heaven with their interior space, featuring animated transitions, interactive consultation planner, craftsmanship breakdown, and customer testimonials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

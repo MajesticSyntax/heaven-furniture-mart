@@ -1,0 +1,6 @@
+{
+  "name": "Heaven Furniture Mart - Custom Furniture",
+  "description": "Ready to build something custom with Heaven Furniture Mart in Chattogram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

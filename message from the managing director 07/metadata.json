@@ -1,0 +1,6 @@
+{
+  "name": "Heaven Furniture Mart Testimonial",
+  "description": "Executive testimonial section for Heaven Furniture Mart featuring Abul Kalam Bhuiyan with smooth entrance animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
