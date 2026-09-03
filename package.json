@@ -1,0 +1,10 @@
+{
+  "name": "heaven-furniture-mart",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npm --prefix \"herosection 01\" run dev",
+    "build": "npm --prefix \"herosection 01\" run build",
+    "preview": "npm --prefix \"herosection 01\" run preview"
+  }
+}

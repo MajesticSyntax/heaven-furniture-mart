@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.vercel
+*.log
+.DS_Store
+herosection 01/dist/
+herosection 01/node_modules/
